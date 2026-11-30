@@ -1,0 +1,6 @@
+{
+  "name": "PharmCheck — Trợ lý Tra cứu & Cảnh báo Tương tác Thuốc",
+  "description": "Công cụ hỗ trợ sinh viên Dược tra cứu tương tác thuốc, phân loại mức độ nghiêm trọng và giải thích cơ chế dược lâm sàng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
